@@ -1,0 +1,18 @@
+{
+  "name": "guacamole-remote-ime",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Apache Guacamole extension: type with the Japanese IME of the remote computer",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24.15"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "scripts/build.sh"
+  },
+  "devDependencies": {
+    "guacamole-common-js": "1.6.0",
+    "jsdom": "31.3.0"
+  }
+}

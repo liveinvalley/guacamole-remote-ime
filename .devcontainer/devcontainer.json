@@ -1,0 +1,9 @@
+{
+  "name": "guacamole-remote-ime",
+  "build": { "dockerfile": "Dockerfile" },
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "remoteUser": "node",
+  "postCreateCommand": "npm ci && gh --version"
+}

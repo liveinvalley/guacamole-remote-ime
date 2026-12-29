@@ -1,0 +1,7 @@
+{
+  "guacamoleVersion": "*",
+  "name": "Remote IME",
+  "namespace": "guacamole-remote-ime",
+  "js": ["remote-ime.js"],
+  "html": ["menu.html"]
+}
